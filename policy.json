@@ -1,0 +1,14 @@
+{
+  "fictional": true,
+  "compensation_amount_uah": 100,
+  "eligible_types": [
+    "cold",
+    "late",
+    "wrong"
+  ],
+  "requires_manager_confirmation": true,
+  "confirmation_provided": false,
+  "public_order_id": false,
+  "private_channel": "умовне приватне повідомлення",
+  "never": "не звинувачувати, не вигадувати причин чи виконаних дій, не обіцяти компенсацію"
+}

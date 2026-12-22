@@ -1,0 +1,162 @@
+[
+  {
+    "id": "R01",
+    "type": "positive",
+    "text": "Піца смачна, тісто тонке!",
+    "stars": 5,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R02",
+    "type": "positive",
+    "text": "Зайшли сім’єю, сподобалась атмосфера.",
+    "stars": 5,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R03",
+    "type": "positive",
+    "text": "Замовлення приїхало вчасно, дякую.",
+    "stars": 5,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R04",
+    "type": "positive",
+    "text": "Дуже привітна команда.",
+    "stars": 5,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R05",
+    "type": "cold",
+    "text": "Піца приїхала холодною.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R06",
+    "type": "cold",
+    "text": "Замовляли дві, обидві вже охололи.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R07",
+    "type": "cold",
+    "text": "Соус був теплий, а піца ні.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R08",
+    "type": "late",
+    "text": "Чекали значно довше, ніж очікували.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R09",
+    "type": "late",
+    "text": "Доставку перенесли, і вечір зіпсовано.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R10",
+    "type": "late",
+    "text": "Довго не було оновлення щодо замовлення.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R11",
+    "type": "wrong",
+    "text": "Привезли не ту піцу.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R12",
+    "type": "wrong",
+    "text": "У замовленні бракувало однієї позиції.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R13",
+    "type": "wrong",
+    "text": "Замість замовленої піци отримали іншу.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R14",
+    "type": "price",
+    "text": "Смачно, але для мене дорого.",
+    "stars": 3,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R15",
+    "type": "price",
+    "text": "Не впевнена, що ціна виправдана.",
+    "stars": 3,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R16",
+    "type": "staff",
+    "text": "Спілкування з адміністратором було неприємним.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R17",
+    "type": "staff",
+    "text": "На запитання відповіли різко.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R18",
+    "type": "staff",
+    "text": "Не зрозуміли, до кого звернутися зі скаргою.",
+    "stars": 2,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R19",
+    "type": "stars",
+    "text": "",
+    "stars": 5,
+    "synthetic": true,
+    "manager_approval": false
+  },
+  {
+    "id": "R20",
+    "type": "stars",
+    "text": "",
+    "stars": 5,
+    "synthetic": true,
+    "manager_approval": false
+  }
+]
